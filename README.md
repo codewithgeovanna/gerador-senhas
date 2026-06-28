@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gerador de Senhas 🔑
 
 Um projeto simples em Python para gerar senhas aleatórias com diferentes níveis de complexidade.
@@ -32,3 +33,7 @@ Sua senha gerada é: aB9!xPz#Qw2@
 - Opção de copiar senha para área de transferência
 
 
+=======
+# gerador-senhas
+Um projeto simples em Python para gerar senhas aleatórias com diferentes níveis de complexidade.
+>>>>>>> 41d701cbc4ed611e15eb0eb53edfbfa3bc62d16a
